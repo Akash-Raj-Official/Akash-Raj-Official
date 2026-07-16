@@ -77,11 +77,6 @@ _Jan 2023 – Aug 2023 | Pune, Maharashtra_
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akash-Raj-Official&show_icons=true&theme=tokyonight&count_private=true" alt="Akash Raj's GitHub Stats" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-Raj-Official&layout=compact&theme=tokyonight&hide=html,css" alt="Akash Raj's Top Languages" height="180px" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akash-Raj-Official&theme=tokyonight" alt="Akash Raj's GitHub Streak" />
 </p>
 
