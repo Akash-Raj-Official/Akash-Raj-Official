@@ -14,7 +14,7 @@
 
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&width=500&height=40&lines=DevOps+%2F+Site+Reliability+Engineer;Cloud+Native+Engineer;Infrastructure+as+Code+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&width=500&height=40&lines=Devops+Engineer" alt="Devops Engineer" />
   </a>
 </p>
 
