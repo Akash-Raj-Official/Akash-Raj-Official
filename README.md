@@ -4,6 +4,9 @@
   <a href="https://linkedin.com/in/akashrajofficial" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://akash-raj-official.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FF8C59?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="mailto:aakashraj.official@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -19,6 +22,8 @@
 </p>
 
 ---
+
+🌐 **Portfolio:** [akash-raj-official.github.io/Portfolio](https://akash-raj-official.github.io/Portfolio/)
 
 ### 🚀 About Me
 
@@ -61,7 +66,7 @@ _Jan 2023 – Aug 2023 | Pune, Maharashtra_
 * **EKS Infrastructure Automation (Terraform, Ansible, ArgoCD)**
   * Fully codified an enterprise-grade AWS EKS cluster (VPC, Node Groups, IRSA, ALB Ingress, and CloudWatch alarms) in Terraform.
   * Established GitOps CD workflows by syncing Helm chart releases automatically with ArgoCD on Git commits.
-* **Cloud-Native Weather Aggregator (Java, Docker, Jenkins)**
+* **Cloud-Native Weather Aggregator (Java, Docker, Jenkins)** — [live demo](https://akash-raj-official.github.io/weather-forecasting-aggregator/)
   * Containerized a Core Java weather service, deployed via Jenkins pipelines to AWS EC2, and exposed Prometheus metrics visualized on Grafana.
 
 ---
